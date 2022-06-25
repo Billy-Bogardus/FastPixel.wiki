@@ -3,6 +3,9 @@ Welcome to the FastPixel wiki!
 The goal of this project is to create a circuit python module that will allow any circuit python capable Micro controller to receive commands from an I2C buss and control a string of Serial RGB LEDs like the Neo pixel lights from Adafruit.
 
 # Software Outline
+* Required Modules
+    * Circuit Python https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel
+    Documentation: https://docs.circuitpython.org/projects/neopixel/en/latest/
 
 # RGB Driver
 * NeoPixel Module from Adafruit
@@ -18,5 +21,7 @@ The goal of this project is to create a circuit python module that will allow an
 
 # Config section/file
 * I2C settings
-* Output Pins
+* NeoPixelSettings
+    * preConfig(bool) - set the Pixel pins automatically or over I2C False -> I2C configuration
+    * Strings (Dict) { 0: {"pin": "Pin Name", "n": 800(Number of Pixels), "bpp": (4 if RGBW 3 if RGB), auto_write: True (False if show() required for changeing to commanded status), "pixel_order": "GRBW", "brightness": 0-1.0} }
 * 
