@@ -25,3 +25,14 @@ The goal of this project is to create a circuit python module that will allow an
     * preConfig(bool) - set the Pixel pins automatically or over I2C False -> I2C configuration
     * Strings (Dict) { 0: {"pin": "Pin Name", "n": 800(Number of Pixels), "bpp": (4 if RGBW 3 if RGB), auto_write: True (False if show() required for changeing to commanded status), "pixel_order": "GRBW", "brightness": 0-1.0} }
 * 
+
+# I2C Slave on the RP2040
+* Adafruit calls slave devices peripherals. use the i2cperipheral library once it is working (https://github.com/adafruit/circuitpython/issues/4536)
+    * Looking into A Custom Build https://learn.adafruit.com/building-circuitpython/build-circuitpython
+    * The Worked On Branch https://github.com/kstillson/circuitpython
+
+* Seems like Circuit python may not support it until version 4.x https://github.com/adafruit/circuitpython/issues/437
+* Arduino https://github.com/dgatf/I2C-slave-multi-address-RP2040/tree/master/arduino
+* micro python example (Forum thread https://forum.micropython.org/viewtopic.php?t=11506)
+    * Actual Snippet for Pico: http://www.crus.in/codes/espruino_pico_i2c.txt
+    * Using Adafruit Register
